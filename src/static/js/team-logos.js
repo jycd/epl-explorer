@@ -65,7 +65,8 @@ const teamLogos = {
     'Barnsley': '/logos/Barnsley.png',
     'Middlesbrough': '/logos/Middlesbrough.png',
     'Middlesborough': '/logos/Middlesbrough.png',
-    'Middlesboro': '/logos/Middlesbrough.png'
+    'Coventry City': '/logos/Coventry City.png',
+    'Coventry': '/logos/Coventry City.png',
 };
 
 function getTeamLogo(teamName) {

@@ -1,8 +1,8 @@
 #!/bin/bash
 mkdir -p data
 base_url="https://football-data.co.uk/mmz4281"
-# Seasons: 2526 (Current), 2425, 2324, 2223, 2122, 2021, 1920, 1819, 1718, 1617
-seasons=("2526" "2425" "2324" "2223" "2122" "2021" "1920" "1819" "1718" "1617")
+# Seasons: 2627 (Current), 2526, 2425, 2324, 2223, 2122, 2021, 1920, 1819, 1718, 1617
+seasons=("2627" "2526" "2425" "2324" "2223" "2122" "2021" "1920" "1819" "1718" "1617")
 
 for season in "${seasons[@]}"; do
     url="${base_url}/${season}/E0.csv"
